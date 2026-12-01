@@ -1,0 +1,9 @@
+node_modules/
+.env
+receipts.config.json
+receipts-out/
+.receipt-cache/
+.receipts-dev-key.json
+service-account*.json
+*.traineddata
+inbox/

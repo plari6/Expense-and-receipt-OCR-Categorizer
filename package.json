@@ -1,0 +1,33 @@
+{
+  "name": "expense-receipt-ocr-categorizer",
+  "version": "1.0.0",
+  "description": "Reads photos of paper receipts with Gemini vision (multi-model fallback + offline OCR), extracts merchant, date, total and tax, categorizes the expense and logs it in Google Sheets.",
+  "type": "module",
+  "bin": {
+    "receipts": "bin/receipts.js"
+  },
+  "scripts": {
+    "start": "node bin/receipts.js",
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.js\"",
+    "demo": "node bin/receipts.js demo"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "receipt",
+    "ocr",
+    "expense",
+    "gemini",
+    "google-sheets",
+    "bookkeeping",
+    "telegram-bot",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": "github:plari6/Expense-and-receipt-OCR-Categorizer",
+  "dependencies": {
+    "commander": "^15.1.0",
+    "tesseract.js": "^7.0.0"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules
+.env
+receipts-out
+.receipt-cache
+test
+examples
+scripts
+.git
+*.md
+service-account*.json

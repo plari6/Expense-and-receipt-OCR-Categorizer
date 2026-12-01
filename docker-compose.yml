@@ -1,0 +1,26 @@
+# docker compose up -d            -> HTTP API on :3000
+# docker compose --profile bot up -d   -> also the Telegram bot
+services:
+  api:
+    build: .
+    command: ["serve"]
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+    ports: ["3000:3000"]
+    volumes:
+      - receipts-data:/data
+      - ./service-account.json:/app/service-account.json:ro
+    restart: unless-stopped
+  telegram:
+    build: .
+    command: ["telegram"]
+    profiles: ["bot"]
+    env_file: .env
+    volumes:
+      - receipts-data:/data
+      - ./service-account.json:/app/service-account.json:ro
+    healthcheck: { disable: true }
+    restart: unless-stopped
+volumes:
+  receipts-data:

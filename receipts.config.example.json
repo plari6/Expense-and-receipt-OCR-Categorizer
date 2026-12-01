@@ -1,0 +1,26 @@
+{
+  "defaultCurrency": "USD",
+  "approvalLimit": 500,
+  "merchantRules": [
+    { "match": "Maple Cab", "category": "Ground Transport" },
+    { "match": "/\b(aws|amazon web services|github|notion)\b/", "category": "Software & Subscriptions" },
+    { "match": "Paper & Pixel", "category": "Office Supplies" }
+  ],
+  "categories": [
+    { "name": "Meals & Entertainment", "glCode": "6400", "keywords": ["restaurant", "cafe", "coffee", "bistro", "bar", "grill", "pizza", "diner", "bakery", "lunch", "dinner", "tip"] },
+    { "name": "Travel - Lodging", "glCode": "6510", "keywords": ["hotel", "inn", "motel", "resort", "airbnb", "room", "nights", "folio"] },
+    { "name": "Travel - Airfare & Rail", "glCode": "6520", "keywords": ["airline", "airways", "flight", "rail", "train", "boarding"] },
+    { "name": "Ground Transport", "glCode": "6530", "keywords": ["taxi", "cab", "uber", "lyft", "parking", "toll", "metro", "bus", "fare"] },
+    { "name": "Fuel & Vehicle", "glCode": "6610", "keywords": ["fuel", "petrol", "diesel", "unleaded", "gasoline", "pump", "tankstelle", "car wash"] },
+    { "name": "Office Supplies", "glCode": "6110", "keywords": ["office", "stationery", "paper", "printer", "ink", "toner", "pens", "notebook"] },
+    { "name": "Equipment & Hardware", "glCode": "1520", "keywords": ["laptop", "monitor", "keyboard", "computer", "electronics", "cable"] },
+    { "name": "Software & Subscriptions", "glCode": "6120", "keywords": ["software", "subscription", "saas", "license", "hosting", "domain"] },
+    { "name": "Telecom & Internet", "glCode": "6210", "keywords": ["mobile", "telecom", "internet", "broadband", "sim"] },
+    { "name": "Shipping & Postage", "glCode": "6150", "keywords": ["shipping", "postage", "courier", "parcel", "stamps"] },
+    { "name": "Professional Services", "glCode": "6300", "keywords": ["consulting", "legal", "accounting", "notary"] },
+    { "name": "Marketing & Advertising", "glCode": "6700", "keywords": ["advertising", "marketing", "printing", "flyers", "business cards"] },
+    { "name": "Training & Education", "glCode": "6800", "keywords": ["course", "training", "workshop", "conference", "books"] },
+    { "name": "Groceries & Supplies", "glCode": "6420", "keywords": ["grocery", "supermarket", "milk", "snacks", "cleaning supplies"] },
+    { "name": "Other", "glCode": "6999", "keywords": [] }
+  ]
+}

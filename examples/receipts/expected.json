@@ -1,0 +1,56 @@
+{
+  "us-restaurant-copper-kettle.jpg": {
+    "merchant": "The Copper Kettle Bistro",
+    "date": "2026-11-14",
+    "currency": "USD",
+    "total": 69,
+    "tax": 4.5,
+    "tip": 10,
+    "category": "Meals & Entertainment"
+  },
+  "de-fuel-nordtank.jpg": {
+    "merchant": "Nordtank Station GmbH",
+    "date": "2026-11-03",
+    "currency": "EUR",
+    "total": 71.46,
+    "tax": 11.41,
+    "tip": null,
+    "category": "Fuel & Vehicle"
+  },
+  "uk-office-paper-pixel.jpg": {
+    "merchant": "Paper & Pixel Ltd",
+    "date": "2026-11-21",
+    "currency": "GBP",
+    "total": 38.4,
+    "tax": 6.4,
+    "tip": null,
+    "category": "Office Supplies"
+  },
+  "ca-taxi-maple-cab.jpg": {
+    "merchant": "Maple Cab Co.",
+    "date": "2026-11-20",
+    "currency": "CAD",
+    "total": 29.99,
+    "tax": 2.99,
+    "tip": 4,
+    "category": "Ground Transport"
+  },
+  "us-hotel-harborview.png": {
+    "merchant": "Harborview Inn",
+    "date": "2026-11-18",
+    "currency": "USD",
+    "total": 324.82,
+    "tax": 26.82,
+    "tip": null,
+    "category": "Travel - Lodging"
+  },
+  "us-coffee-bean-there.jpg": {
+    "merchant": "Bean There Coffee",
+    "date": "2026-11-25",
+    "currency": "USD",
+    "total": 9.63,
+    "tax": 0.63,
+    "tip": null,
+    "category": "Meals & Entertainment"
+  }
+}

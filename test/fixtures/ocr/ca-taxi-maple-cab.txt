@@ -1,0 +1,17 @@
+MAPLE CAB CO.
+Toronto, ON
+HST # 81234 5678 RT0001
+
+Trip 77812 Cab 214
+2026-11-20 2131-810)
+From: Union Station
+
+To: 55 Bloor St w
+
+Fare 23500
+HST 13% 20.99
+Tip 4.00
+TOTAL CAD 29.99
+Debit ****3302 APPROVED
+
+Thank you for riding Maple Cab
